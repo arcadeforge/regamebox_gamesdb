@@ -1,0 +1,22 @@
+{
+  "mame2003plus": {
+    "repo": "libretro/mame2003-plus-libretro",
+    "commit": "bb6b329af7a8a81499853e273e234e707502db3d",
+    "candidate": "metadata/mame2003-plus.xml"
+  },
+  "mame2010": {
+    "repo": "libretro/mame2010-libretro",
+    "commit": "16a9093cf0fded4895c035e7fb01e88f38eaf08d",
+    "candidate": "mame2010.xml"
+  },
+  "mame2016": {
+    "repo": "libretro/mame2016-libretro",
+    "commit": "ae07c2f88ff2482ba9f50ffc8c9e7e6fbfe97d0a",
+    "reference": "https://github.com/libretro/libretro-database/tree/master/metadat/mame"
+  },
+  "fbneo": {
+    "repo": "libretro/FBNeo",
+    "commit": "5c1e822e6e4436ac90d1fcd3848b783561b90393",
+    "candidate_directory": "dats"
+  }
+}
